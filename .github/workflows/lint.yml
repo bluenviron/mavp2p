@@ -10,7 +10,7 @@ permissions:
   contents: read
 
 jobs:
-  go:
+  lint_go:
     runs-on: ubuntu-26.04
 
     steps:
@@ -24,7 +24,7 @@ jobs:
         with:
           version: v2.16.0
 
-  go_mod:
+  lint_go_mod:
     runs-on: ubuntu-26.04
 
     steps:
@@ -38,7 +38,7 @@ jobs:
           go mod download
           go mod tidy -diff
 
-  other:
+  lint_other:
     runs-on: ubuntu-26.04
 
     steps:
